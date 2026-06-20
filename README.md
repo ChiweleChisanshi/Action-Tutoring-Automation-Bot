@@ -138,16 +138,7 @@ To keep the bot working correctly, the following maintenance steps are recommend
 
 Human review is important because sentiment analysis may not always understand context, sarcasm, or mixed feedback.
 
-## Screenshots
 
-This repository includes screenshots of:
-
-- Action Tutoring request form
-- Flow 1 confirmation email
-- Flow 2 reminder email
-- Flow 3 review request email
-- Flow 4 sentiment analysis process
-- Negative feedback follow-up alert email
 
 ## Skills Demonstrated
 
